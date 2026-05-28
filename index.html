@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Awana Idaman — Kuala Kangsar | Luxury Travel</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a class="nav-logo" href="index.html">
+    <div class="nav-logo-emblem">
+      <img src="images/logo.jpg" alt="Awana Idaman">
+    </div>
+    <div class="nav-logo-text">
+      <span>Awana Idaman</span>
+      <span>Kuala Kangsar · Perak</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#destinations">Destinations</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#ticketing">Ticketing</a></li>
+    <li><a href="#enquiry" class="nav-enquire">Enquire Now</a></li>
+  </ul>
+  <button class="nav-hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#destinations" onclick="toggleMenu()">Destinations</a>
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#packages" onclick="toggleMenu()">Packages</a>
+  <a href="#ticketing" onclick="toggleMenu()">Ticketing</a>
+  <a href="#enquiry" onclick="toggleMenu()">Enquire Now</a>
+</div>
+
+<!-- HERO — CINEMATIC SLIDESHOW -->
+<section id="top" class="hero">
+  <div class="hero-slides">
+    <div class="hero-slide"></div>
+    <div class="hero-slide"></div>
+    <div class="hero-slide"></div>
+    <div class="hero-slide"></div>
+    <div class="hero-slide"></div>
+    <div class="hero-slide"></div>
+    <div class="hero-slide"></div>
+    <div class="hero-slide"></div>
+    <div class="hero-slide"></div>
+    <div class="hero-slide"></div>
+  </div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <div class="hero-location">Malaysia's Trusted Travel Partner</div>
+    <h1>Journey Beyond<br><em>Every Horizon</em></h1>
+    <p class="hero-tagline">Bespoke travel experiences crafted for families, groups, and corporate clients. From spiritual Umrah to island escapes — we arrange it all.</p>
+    <div class="hero-buttons">
+      <a href="https://wa.me/60173540285?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20a%20travel%20package." class="btn-gold" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Get In Touch
+      </a>
+      <a href="#destinations" class="btn-ghost">Explore Destinations ↓</a>
+    </div>
+  </div>
+
+  <div class="hero-slide-label">
+    <span id="slideLabel">Kuala Lumpur, Malaysia</span>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hero-stat"><strong>14+</strong><span>Destinations</span></div>
+    <div class="hero-stat"><strong>6</strong><span>Packages</span></div>
+    <div class="hero-stat"><strong>3</strong><span>Agents</span></div>
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section id="destinations">
+  <div class="reveal">
+    <div class="section-eyebrow">Explore the World</div>
+    <h2 class="section-title">Destinations</h2>
+    <p class="section-subtitle">Select a destination to discover what we offer, top experiences, and how to book your journey.</p>
+  </div>
+
+  <div class="dest-grid reveal">
+    <a href="destinations/malaysia.html" class="dest-card">
+      <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="dest-card-overlay"></div>
+      <div class="dest-card-content">
+        <div class="dest-flag-large">🇲🇾</div>
+        <div class="dest-card-name">Malaysia</div>
+        <div class="dest-card-region">Southeast Asia</div>
+      </div>
+      <div class="dest-card-arrow">→</div>
+    </a>
+
+    <a href="destinations/indonesia.html" class="dest-card">
+      <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="dest-card-overlay"></div>
+      <div class="dest-card-content">
+        <div class="dest-flag-large">🇮🇩</div>
+        <div class="dest-card-name">Indonesia</div>
+        <div class="dest-card-region">Southeast Asia</div>
+      </div>
+      <div class="dest-card-arrow">→</div>
+    </a>
+
+    <a href="destinations/thailand.html" class="dest-card">
+      <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="dest-card-overlay"></div>
+      <div class="dest-card-content">
+        <div class="dest-flag-large">🇹🇭</div>
+        <div class="dest-card-name">Thailand</div>
+        <div class="dest-card-region">Southeast Asia</div>
+      </div>
+      <div class="dest-card-arrow">→</div>
+    </a>
+
+    <a href="destinations/singapore.html" class="dest-card">
+      <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="dest-card-overlay"></div>
+      <div class="dest-card-content">
+        <div class="dest-flag-large">🇸🇬</div>
+        <div class="dest-card-name">Singapore</div>
+        <div class="dest-card-region">Southeast Asia</div>
+      </div>
+      <div class="dest-card-arrow">→</div>
+    </a>
+
+    <a href="destinations/brunei.html" class="dest-card">
+      <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="dest-card-overlay"></div>
+      <div class="dest-card-content">
+        <div class="dest-flag-large">🇧🇳</div>
+        <div class="dest-card-name">Brunei</div>
+        <div class="dest-card-region">Southeast Asia</div>
+      </div>
+      <div class="dest-card-arrow">→</div>
+    </a>
+
+    <a href="destinations/vietnam.html" class="dest-card">
+      <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="dest-card-overlay"></div>
+      <div class="dest-card-content">
+        <div class="dest-flag-large">🇻🇳</div>
+        <div class="dest-card-name">Vietnam</div>
+        <div class="dest-card-region">Southeast Asia</div>
+      </div>
+      <div class="dest-card-arrow">→</div>
+    </a>
+
+    <a href="destinations/philippines.html" class="dest-card">
+      <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="dest-card-overlay"></div>
+      <div class="dest-card-content">
+        <div class="dest-flag-large">🇵🇭</div>
+        <div class="dest-card-name">Philippines</div>
+        <div class="dest-card-region">Southeast Asia</div>
+      </div>
+      <div class="dest-card-arrow">→</div>
+    </a>
+
+    <a href="destinations/myanmar.html" class="dest-card">
+      <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1583435292794-4803a56c5043?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')"></div>
+      <div class="dest-card-overlay"></div>
+      <div class="dest-card-content">
+        <div class="dest-flag-large">🇲🇲</div>
+        <div class="dest-card-name">Myanmar</div>
+        <div class="dest-card-region">Southeast Asia</div>
+      </div>
+      <div class="dest-card-arrow">→</div>
+    </a>
+
+    <a href="destinations/cambodia.html" class="dest-card">
+      <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1570366583862-f91883984fde?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="dest-card-overlay"></div>
+      <div class="dest-card-content">
+        <div class="dest-flag-large">🇰🇭</div>
+        <div class="dest-card-name">Cambodia</div>
+        <div class="dest-card-region">Southeast Asia</div>
+      </div>
+      <div class="dest-card-arrow">→</div>
+    </a>
+
+    <a href="destinations/laos.html" class="dest-card">
+      <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="dest-card-overlay"></div>
+      <div class="dest-card-content">
+        <div class="dest-flag-large">🇱🇦</div>
+        <div class="dest-card-name">Laos</div>
+        <div class="dest-card-region">Southeast Asia</div>
+      </div>
+      <div class="dest-card-arrow">→</div>
+    </a>
+
+    <a href="destinations/australia.html" class="dest-card">
+      <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="dest-card-overlay"></div>
+      <div class="dest-card-content">
+        <div class="dest-flag-large">🇦🇺</div>
+        <div class="dest-card-name">Australia</div>
+        <div class="dest-card-region">Oceania</div>
+      </div>
+      <div class="dest-card-arrow">→</div>
+    </a>
+
+    <a href="destinations/japan.html" class="dest-card">
+      <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="dest-card-overlay"></div>
+      <div class="dest-card-content">
+        <div class="dest-flag-large">🇯🇵</div>
+        <div class="dest-card-name">Japan</div>
+        <div class="dest-card-region">East Asia</div>
+      </div>
+      <div class="dest-card-arrow">→</div>
+    </a>
+
+    <a href="destinations/south-korea.html" class="dest-card">
+      <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1549880338-65ddcdfd017b?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="dest-card-overlay"></div>
+      <div class="dest-card-content">
+        <div class="dest-flag-large">🇰🇷</div>
+        <div class="dest-card-name">South Korea</div>
+        <div class="dest-card-region">East Asia</div>
+      </div>
+      <div class="dest-card-arrow">→</div>
+    </a>
+
+    <a href="destinations/china.html" class="dest-card">
+      <div class="dest-card-bg" style="background-image:url('https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="dest-card-overlay"></div>
+      <div class="dest-card-content">
+        <div class="dest-flag-large">🇨🇳</div>
+        <div class="dest-card-name">China</div>
+        <div class="dest-card-region">East Asia</div>
+      </div>
+      <div class="dest-card-arrow">→</div>
+    </a>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="reveal">
+    <div class="section-eyebrow">What We Offer</div>
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-subtitle">From inbound tours to spiritual journeys — every package is crafted around you.</p>
+  </div>
+  <div class="services-grid reveal">
+    <div class="service-card" data-key="inbound">
+      <div class="service-num">01</div>
+      <div class="service-icon-large">🏝️</div>
+      <h3>Malaysia Inbound Tours</h3>
+      <p>Kuala Lumpur, Langkawi, Penang, Genting, Cameron Highlands, Sabah, Sarawak, airport transfers, and private tours across Malaysia.</p>
+      <div class="service-learn">Learn More →</div>
+    </div>
+    <div class="service-card" data-key="outbound">
+      <div class="service-num">02</div>
+      <div class="service-icon-large">✈️</div>
+      <h3>Outbound Tours</h3>
+      <p>Saudi Umrah, Egypt, Turkey, Pakistan, Indonesia, Thailand, and comprehensive ASEAN travel arrangements for groups and individuals.</p>
+      <div class="service-learn">Learn More →</div>
+    </div>
+    <div class="service-card" data-key="ticketing">
+      <div class="service-num">03</div>
+      <div class="service-icon-large">🎫</div>
+      <h3>Worldwide Ticketing</h3>
+      <p>Flight ticket enquiries and booking assistance to destinations all over the world. Share your route and we will find the best options.</p>
+      <div class="service-learn">Learn More →</div>
+    </div>
+    <div class="service-card" data-key="custom">
+      <div class="service-num">04</div>
+      <div class="service-icon-large">🧳</div>
+      <h3>Custom Travel</h3>
+      <p>Group tours, family holidays, corporate trips, hotel bookings, transport arrangements, and full visa support — all in one place.</p>
+      <div class="service-learn">Learn More →</div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section id="packages">
+  <div class="reveal">
+    <div class="section-eyebrow">Featured Packages</div>
+    <h2 class="section-title">Journeys We Love</h2>
+    <p class="section-subtitle">Inbound, outbound and spiritual journeys — every package customised by date, hotel class, passengers and budget.</p>
+  </div>
+  <div class="packages-grid reveal">
+    <div class="pkg-card">
+      <div class="pkg-bg" style="background-image:url('https://images.unsplash.com/photo-1564769610726-59cead6a6f8f?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="pkg-overlay"></div>
+      <div class="pkg-content">
+        <div class="pkg-badge-lux">Spiritual</div>
+        <h3>Saudi Umrah</h3>
+        <p class="pkg-desc">Economy, standard, and VIP packages inclusive of visa, hotels in Makkah & Madinah, flights and group support.</p>
+        <a href="https://wa.me/60173540285?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20the%20Saudi%20Umrah%20package." class="pkg-enquire" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Enquire
+        </a>
+      </div>
+    </div>
+    <div class="pkg-card">
+      <div class="pkg-bg" style="background-image:url('https://images.unsplash.com/photo-1568322445389-f64ac2515020?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="pkg-overlay"></div>
+      <div class="pkg-content">
+        <div class="pkg-badge-lux">Heritage</div>
+        <h3>Egypt Tours</h3>
+        <p class="pkg-desc">Cairo, Pyramids of Giza, Nile river experiences, Alexandria, and historical Islamic landmarks.</p>
+        <a href="https://wa.me/60173540285?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20the%20Egypt%20Tour%20package." class="pkg-enquire" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Enquire
+        </a>
+      </div>
+    </div>
+    <div class="pkg-card">
+      <div class="pkg-bg" style="background-image:url('https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="pkg-overlay"></div>
+      <div class="pkg-content">
+        <div class="pkg-badge-lux">Culture</div>
+        <h3>Turkey Holidays</h3>
+        <p class="pkg-desc">Istanbul, Bursa, Cappadocia, Pamukkale — rich cultural tours for Malaysian families and agencies.</p>
+        <a href="https://wa.me/60173540285?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20the%20Turkey%20Holiday%20package." class="pkg-enquire" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Enquire
+        </a>
+      </div>
+    </div>
+    <div class="pkg-card">
+      <div class="pkg-bg" style="background-image:url('https://images.unsplash.com/photo-1580674684081-7617fbf3d745?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="pkg-overlay"></div>
+      <div class="pkg-content">
+        <div class="pkg-badge-lux">Adventure</div>
+        <h3>Pakistan Packages</h3>
+        <p class="pkg-desc">Breathtaking northern areas, vibrant city tours, family visits and fully customised itineraries.</p>
+        <a href="https://wa.me/60173540285?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20the%20Pakistan%20package." class="pkg-enquire" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Enquire
+        </a>
+      </div>
+    </div>
+    <div class="pkg-card">
+      <div class="pkg-bg" style="background-image:url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="pkg-overlay"></div>
+      <div class="pkg-content">
+        <div class="pkg-badge-lux">Island</div>
+        <h3>Indonesia Getaways</h3>
+        <p class="pkg-desc">Bali, Jakarta, Bandung, Lombok, Yogyakarta — halal-friendly travel for the ideal Indonesian escape.</p>
+        <a href="https://wa.me/60173540285?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20the%20Indonesia%20package." class="pkg-enquire" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Enquire
+        </a>
+      </div>
+    </div>
+    <div class="pkg-card">
+      <div class="pkg-bg" style="background-image:url('https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=800&q=80')"></div>
+      <div class="pkg-overlay"></div>
+      <div class="pkg-content">
+        <div class="pkg-badge-lux">Escape</div>
+        <h3>Thailand Escapes</h3>
+        <p class="pkg-desc">Bangkok, Phuket, Krabi, Pattaya, Hat Yai — shopping trips, island tours, and family packages.</p>
+        <a href="https://wa.me/60173540285?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20the%20Thailand%20package." class="pkg-enquire" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Enquire
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKETING -->
+<section id="ticketing">
+  <div class="ticketing-inner">
+    <div class="ticketing-left reveal">
+      <div class="section-eyebrow">Worldwide Ticketing</div>
+      <h2>Flight Tickets to <em>Everywhere</em></h2>
+      <p>Send your travel date, route, passenger count, and preferred airline. Our agents will respond with the best available options and a competitive quotation.</p>
+      <a href="#enquiry" class="btn-ghost" style="display:inline-flex;align-items:center;gap:10px;">Make an Enquiry ↓</a>
+    </div>
+    <div class="agents-list reveal">
+      <div class="agent-row">
+        <div class="agent-info">
+          <div class="agent-init-box">IS</div>
+          <div><div class="agent-name">Ismail</div><div class="agent-num">+60 17-354 0285</div></div>
+        </div>
+        <a href="https://wa.me/60173540285?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20flight%20tickets." class="agent-wa" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chat
+        </a>
+      </div>
+      <div class="agent-row">
+        <div class="agent-info">
+          <div class="agent-init-box">UM</div>
+          <div><div class="agent-name">Umi</div><div class="agent-num">+60 18-213 0225</div></div>
+        </div>
+        <a href="https://wa.me/60182130225?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20flight%20tickets." class="agent-wa" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chat
+        </a>
+      </div>
+      <div class="agent-row">
+        <div class="agent-info">
+          <div class="agent-init-box">FA</div>
+          <div><div class="agent-name">Faisal</div><div class="agent-num">+60 18-919 6098</div></div>
+        </div>
+        <a href="https://wa.me/60189196098?text=Assalamualaikum%2C%20I%20would%20like%20to%20enquire%20about%20flight%20tickets." class="agent-wa" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chat
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ENQUIRY -->
+<section id="enquiry">
+  <div class="enquiry-wrap">
+    <div class="enquiry-info reveal">
+      <div class="section-eyebrow">Get In Touch</div>
+      <h2>Request a Quotation</h2>
+      <p>Tell us about your travel plans and one of our advisors will respond with a personalised package and quote.</p>
+      <div class="contact-list">
+        <div class="contact-item"><span class="contact-icon">📍</span> Kuala Kangsar, Perak, Malaysia</div>
+        <div class="contact-item"><span class="contact-icon">📧</span> <a href="mailto:awanaidaman.ismail@gmail.com">awanaidaman.ismail@gmail.com</a></div>
+        <div class="contact-item"><span class="contact-icon">📞</span> +60 17-354 0285</div>
+      </div>
+    </div>
+    <div class="enquiry-form reveal">
+      <div class="form-row">
+        <div class="form-group"><label>Full Name</label><input type="text" id="fname" placeholder="Ahmad bin Abdullah"></div>
+        <div class="form-group"><label>Phone Number</label><input type="tel" id="fphone" placeholder="+60 12-345 6789"></div>
+      </div>
+      <div class="form-group"><label>Email Address</label><input type="email" id="femail" placeholder="you@example.com"></div>
+      <div class="form-group"><label>Travel Type</label>
+        <div class="select-wrap">
+          <select id="ftype">
+            <option value="">— Select travel type —</option>
+            <option>Malaysia Inbound Tour</option>
+            <option>Saudi Umrah Package</option>
+            <option>Outbound Tour</option>
+            <option>Worldwide Ticketing</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group"><label>Message</label><textarea id="fmsg" placeholder="Destination, travel dates, number of passengers, budget…"></textarea></div>
+      <div class="form-actions">
+        <button class="btn-wa-form" onclick="sendViaWhatsApp()">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </button>
+        <button class="btn-email-form" onclick="sendViaEmail()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Send Email
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section id="trust">
+  <div class="reveal" style="margin-bottom:3rem;">
+    <div class="section-eyebrow">Our Promise</div>
+    <h2 class="section-title">Why Awana Idaman</h2>
+  </div>
+  <div class="trust-grid reveal">
+    <div class="trust-card"><div class="trust-num">01</div><h3>Safe & Reliable</h3><p>Your safety and comfort are always our top priority on every trip we arrange.</p></div>
+    <div class="trust-card"><div class="trust-num">02</div><h3>24/7 Support</h3><p>Our team is reachable before, during, and after your journey — always.</p></div>
+    <div class="trust-card"><div class="trust-num">03</div><h3>Competitive Pricing</h3><p>Best value packages without compromising on quality or experience.</p></div>
+    <div class="trust-card"><div class="trust-num">04</div><h3>Trusted Advisors</h3><p>Experienced agents who care about every detail of your travel experience.</p></div>
+    <div class="trust-card"><div class="trust-num">05</div><h3>Global Reach</h3><p>From ASEAN getaways to spiritual journeys — we cover it all.</p></div>
+    <div class="trust-card"><div class="trust-num">06</div><h3>Memorable Journeys</h3><p>Crafting travel that creates memories and stories to last a lifetime.</p></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand-text">Awana Idaman</div>
+      <div class="footer-tagline">Kuala Kangsar · Perak · Malaysia</div>
+      <p class="footer-desc">Malaysia inbound tours, Saudi Umrah packages, outbound travel, and worldwide flight ticketing — all from a team you can trust.</p>
+      <div class="footer-contacts">
+        <div class="footer-contact-row">📍 Kuala Kangsar, Perak, Malaysia</div>
+        <div class="footer-contact-row">📧 <a href="mailto:awanaidaman.ismail@gmail.com">awanaidaman.ismail@gmail.com</a></div>
+        <div class="footer-contact-row">📞 <a href="tel:+60173540285">+60 17-354 0285</a></div>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul class="footer-links">
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#ticketing">Ticketing</a></li>
+        <li><a href="#enquiry">Enquire Now</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Our Agents</h4>
+      <div class="footer-agents">
+        <div class="footer-agent">
+          <div class="footer-agent-init">IS</div>
+          <div class="footer-agent-info"><strong>Ismail</strong><a href="https://wa.me/60173540285?text=Assalamualaikum" target="_blank">+60 17-354 0285</a></div>
+        </div>
+        <div class="footer-agent">
+          <div class="footer-agent-init">UM</div>
+          <div class="footer-agent-info"><strong>Umi</strong><a href="https://wa.me/60182130225?text=Assalamualaikum" target="_blank">+60 18-213 0225</a></div>
+        </div>
+        <div class="footer-agent">
+          <div class="footer-agent-init">FA</div>
+          <div class="footer-agent-info"><strong>Faisal</strong><a href="https://wa.me/60189196098?text=Assalamualaikum" target="_blank">+60 18-919 6098</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Awana Idaman Kuala Kangsar. All rights reserved.</p>
+    <a href="mailto:awanaidaman.ismail@gmail.com">awanaidaman.ismail@gmail.com</a>
+  </div>
+</footer>
+
+<!-- SERVICE MODAL -->
+<div id="infoModal" class="modal-overlay">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <h2 class="modal-title" id="modalTitle"></h2>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-footer">
+      <a id="modalWaBtn" href="#" target="_blank" rel="noopener" class="modal-wa-btn">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Enquire on WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
